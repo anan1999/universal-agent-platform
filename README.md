@@ -1,5 +1,7 @@
 # Universal Agent Platform
 
+Universal Agent Platform (UAP) helps AI-assisted projects carry useful context from one session to the next. It keeps a compact project index, reusable procedures, and validation commands with the repository. A new session uses that map to find relevant files and run the project’s checks. The default workflow starts with one agent and uses deterministic planning.
+
 ## Start with a goal and this URL
 
 In an AI coding assistant that can read GitHub and run commands in your project, this is the
@@ -467,3 +469,4 @@ is in `docs/`. The release evidence, including the bounded real-provider run, is
 - Temporary Skill repair, promotion, and publication require human review; V2.2 records the
   evidence and candidate state but does not mutate trusted packages autonomously.
 - Authentication, distributed execution, Kubernetes and multi-user tenancy are out of scope.
+
